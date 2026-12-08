@@ -636,7 +636,7 @@ h2 {
 .cert-track {
   display: flex; gap: 16px;
   width: max-content;
-  animation: certScroll 30s linear infinite;
+  animation: certScroll 52s linear infinite;
 }
 .cert-track-wrap:hover .cert-track,
 .cert-track-wrap:focus-within .cert-track { animation-play-state: paused; }
@@ -786,6 +786,255 @@ h2 {
 }
 .contact-inner h2 { margin-bottom: 34px; }
 .contact-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+/* ── FIND ME (profile links) ───────────────────────────────── */
+.find-me {
+  position: relative;
+  max-width: 560px;
+  margin: 40px auto 0;
+  padding: 18px;
+  text-align: left;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background:
+    radial-gradient(120% 150% at 6% 0%, rgba(79, 209, 255, .10), transparent 52%),
+    radial-gradient(120% 150% at 100% 100%, rgba(139, 124, 255, .14), transparent 56%),
+    rgba(10, 18, 32, .74);
+  box-shadow:
+    0 26px 60px rgba(0, 0, 0, .42),
+    inset 0 1px 0 rgba(255, 255, 255, .06);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* two ambient orbs, kept inside the panel */
+.find-me::before,
+.find-me::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  filter: blur(34px);
+  pointer-events: none;
+}
+.find-me::before {
+  top: -80px;
+  left: -50px;
+  background: rgba(79, 209, 255, .32);
+}
+.find-me::after {
+  right: -60px;
+  bottom: -90px;
+  background: rgba(139, 124, 255, .36);
+}
+
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .find-me {
+    background:
+      radial-gradient(120% 150% at 6% 0%, rgba(79, 209, 255, .12), transparent 52%),
+      radial-gradient(120% 150% at 100% 100%, rgba(139, 124, 255, .16), transparent 56%),
+      rgba(10, 18, 32, .58);
+    -webkit-backdrop-filter: blur(14px) saturate(1.25);
+    backdrop-filter: blur(14px) saturate(1.25);
+  }
+}
+
+.find-me-label {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 2px 6px 14px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.find-me-label::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(79, 209, 255, .4), transparent);
+}
+
+.find-links { display: grid; gap: 8px; }
+
+.find-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr) 24px;
+  align-items: center;
+  gap: 14px;
+  min-height: 62px;
+  padding: 10px 14px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .025);
+  color: var(--text);
+  text-align: left;
+  text-decoration: none;
+  overflow: hidden;
+  isolation: isolate;
+  transition:
+    background .25s var(--ease),
+    border-color .25s var(--ease),
+    transform .25s var(--ease),
+    box-shadow .25s var(--ease);
+}
+.find-row:hover {
+  background: rgba(148, 180, 220, .075);
+  border-color: var(--line-strong);
+  transform: translateY(-2px);
+  box-shadow: 0 16px 34px rgba(0, 0, 0, .34);
+}
+.find-row:focus-visible {
+  background: rgba(148, 180, 220, .075);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(79, 209, 255, .18);
+}
+
+.find-icon {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: linear-gradient(160deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, .015));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08);
+  color: var(--muted);
+  transition:
+    color .25s var(--ease),
+    border-color .25s var(--ease),
+    background .25s var(--ease);
+}
+.find-icon svg { display: block; width: 20px; height: 20px; fill: currentColor; }
+.find-icon--letter {
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--violet);
+}
+.find-icon--letter::before { content: "A"; }
+.find-row:hover .find-icon,
+.find-row:focus-visible .find-icon {
+  color: var(--accent);
+  border-color: rgba(79, 209, 255, .42);
+  background: linear-gradient(160deg, rgba(79, 209, 255, .14), rgba(79, 209, 255, .03));
+}
+.find-row:hover .find-icon--letter,
+.find-row:focus-visible .find-icon--letter { color: #b9b0ff; }
+
+.find-meta {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.find-name {
+  font-size: 14.5px;
+  font-weight: 600;
+  letter-spacing: -.005em;
+  color: var(--text);
+}
+.find-handle {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.find-arrow {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  color: var(--muted-2);
+  transition: color .25s var(--ease), transform .25s var(--ease);
+}
+.find-arrow svg {
+  display: block;
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.find-row:hover .find-arrow,
+.find-row:focus-visible .find-arrow {
+  color: var(--accent);
+  transform: translate(2px, -2px);
+}
+
+/* Sparkles: a quieter adaptation of the Uiverse "Follow me" hover */
+.find-spark { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+.find-spark svg {
+  position: absolute;
+  top: 50%;
+  left: 34px;
+  width: 9px;
+  height: 9px;
+  opacity: 0;
+  transform: scale(.3);
+  transition: transform .9s cubic-bezier(.05, .83, .43, .96), opacity .5s ease;
+}
+.find-spark .fs-2 { transition-delay: .03s; }
+.find-spark .fs-3 { transition-delay: .06s; }
+.find-spark .fs-4 { transition-delay: .09s; }
+.find-spark .fs-1,
+.find-spark .fs-3 {
+  fill: var(--accent);
+  filter: drop-shadow(0 0 5px rgba(79, 209, 255, .75));
+}
+.find-spark .fs-2,
+.find-spark .fs-4 {
+  fill: var(--violet);
+  filter: drop-shadow(0 0 5px rgba(139, 124, 255, .75));
+}
+.find-row:hover .find-spark svg,
+.find-row:focus-visible .find-spark svg { opacity: 1; }
+.find-row:hover .fs-1,
+.find-row:focus-visible .fs-1 { transform: translate(-14px, -22px) scale(1) rotate(12deg); }
+.find-row:hover .fs-2,
+.find-row:focus-visible .fs-2 { transform: translate(28px, -27px) scale(.85) rotate(-10deg); }
+.find-row:hover .fs-3,
+.find-row:focus-visible .fs-3 { transform: translate(64px, 20px) scale(.7) rotate(20deg); }
+.find-row:hover .fs-4,
+.find-row:focus-visible .fs-4 { transform: translate(-2px, 27px) scale(.6) rotate(-16deg); }
+
+@media (max-width: 560px) {
+  .find-me { margin-top: 30px; padding: 14px; }
+  .find-row {
+    grid-template-columns: 36px minmax(0, 1fr) 22px;
+    gap: 12px;
+    min-height: 58px;
+    padding: 9px 11px;
+  }
+  .find-icon { width: 36px; height: 36px; }
+  .find-icon svg { width: 18px; height: 18px; }
+  .find-handle { font-size: 11px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .find-spark { display: none; }
+  .find-row:hover { transform: none; }
+}
 
 /* ════════════════════════════════════════════
    FOOTER

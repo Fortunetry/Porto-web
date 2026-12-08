@@ -1,241 +1,351 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Aditya Ramandasswara — self-taught backend developer and pixel artist. Building systems with logic and pixel art.">
-  <title>Aditya Ramandasswara — Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Aditya Ramandasswara — self-taught backend developer and pixel artist. Building systems with logic and pixel art."
+    />
+    <title>Aditya Ramandasswara — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <!-- ── SCROLL PROGRESS ── -->
-  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
-
-  <!-- ── ANNOUNCEMENT BANNER ── -->
-  <div class="pencil-banner">
-    <span class="pencil-dot" aria-hidden="true"></span>
-    Open to internship &amp; freelance opportunities — let's build something.
-    <a href="mailto:adityars.v2@gmail.com">Contact me →</a>
-  </div>
-
-  <!-- ── NAVBAR ── -->
-  <nav class="navbar" id="navbar" aria-label="Primary">
-    <a class="navbar-logo" href="#hero">
-      <img src="gambar/llyod IS WATER.gif" alt="">
-      <span>Aditya.dev</span>
-    </a>
-    <ul class="navbar-links" id="navMenu">
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#pixel">Pixel Art</a></li>
-      <li><a href="WebTugas/login.html">Web Tugas</a></li>
-      <li><a href="Pixel_art.html" target="_blank" rel="noopener">Gallery</a></li>
-      <li class="mobile-cta"><a href="mailto:adityars.v2@gmail.com">Get in touch →</a></li>
-    </ul>
-    <a href="mailto:adityars.v2@gmail.com" class="btn btn-primary navbar-cta">Get in touch</a>
-    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">☰</button>
-  </nav>
-
-  <main id="main">
-
-    <!-- ── HERO : perspective depth scene ── -->
-    <section class="hero" id="hero" aria-labelledby="hero-title">
-      <div class="hero-scene" id="heroScene">
-
-        <!-- decorative depth layers (pointer parallax target) -->
-        <div class="scene-layer scene-grid" aria-hidden="true"></div>
-        <div class="scene-layer scene-aurora" aria-hidden="true"></div>
-        <div class="scene-layer scene-ring" aria-hidden="true"></div>
-        <div class="scene-layer scene-orb scene-orb--a" aria-hidden="true"></div>
-        <div class="scene-layer scene-orb scene-orb--b" aria-hidden="true"></div>
-        <div class="scene-layer scene-pixels" aria-hidden="true">
-          <span class="px-bit" style="--x:12%;--y:24%;--s:8px"></span>
-          <span class="px-bit px-bit--round" style="--x:22%;--y:78%;--s:6px;--c:var(--violet)"></span>
-          <span class="px-bit" style="--x:44%;--y:12%;--s:6px;--o:.4"></span>
-          <span class="px-bit px-bit--round" style="--x:86%;--y:36%;--s:7px;--o:.7"></span>
-          <span class="px-bit" style="--x:68%;--y:86%;--s:9px;--c:var(--violet);--o:.45"></span>
-          <span class="px-bit" style="--x:94%;--y:70%;--s:5px;--o:.35"></span>
-        </div>
-
-        <!-- content plane (kept stable) -->
-        <div class="hero-shell">
-          <div class="hero-copy">
-            <p class="hero-eyebrow">
-              <span class="eyebrow-dot" aria-hidden="true"></span>
-              Junior Developer · Backend Focus
-            </p>
-
-            <h1 class="hero-title" id="hero-title">
-              Building systems<br>
-              with <span class="accent-word">logic</span><br>
-              and pixel art.
-            </h1>
-
-            <p class="hero-sub">
-              Self-taught developer majoring in Software Engineering.
-              I write clean back-end logic and craft pixel art on the side.
-            </p>
-
-            <div class="hero-actions">
-              <a href="#about" class="btn btn-primary">Learn about me</a>
-              <a href="Pixel_art.html" target="_blank" rel="noopener" class="btn btn-ghost">View gallery →</a>
-            </div>
-
-            <div class="hero-meta">
-              <span>Backend</span>
-              <span>Python</span>
-              <span>Pixel Studio</span>
-              <span>Indie game dev</span>
-            </div>
-          </div>
-
-          <div class="hero-stage">
-            <div class="stage-frame">
-              <div class="stage-topbar" aria-hidden="true">
-                <i></i><i></i><i></i>
-                <span>pixel_studio.exe</span>
-              </div>
-              <div class="stage-media">
-                <img src="gambar/llyod IS WATER.gif" alt="Pixel art animation of Llyod holding a glass of water" width="320" height="320">
-              </div>
-              <div class="stage-caption">
-                <span><strong>Llyod</strong> · The Greatest Estate Developer</span>
-                <em>ANIMATED</em>
-              </div>
-            </div>
-            <span class="stage-chip stage-chip--1" aria-hidden="true">Backend logic</span>
-            <span class="stage-chip stage-chip--2" aria-hidden="true">Pixel art</span>
-          </div>
-        </div>
-
-        <!-- Scroll indicator -->
-        <div class="hero-scroll-hint" aria-hidden="true">
-          <div class="scroll-line"></div>
-          <span>scroll</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ── TECH STRIP ── -->
-    <div class="tech-strip" aria-label="Tools and technologies">
-      <div class="tech-strip-inner">
-        <span class="tech-item"><img src="gambar/html.png" alt="" width="17" height="17"> HTML</span>
-        <span class="tech-sep" aria-hidden="true">/</span>
-        <span class="tech-item"><img src="gambar/css-3.png" alt="" width="17" height="17"> CSS</span>
-        <span class="tech-sep" aria-hidden="true">/</span>
-        <span class="tech-item"><img src="gambar/Python-logo.png" alt="" width="17" height="17"> Python</span>
-        <span class="tech-sep" aria-hidden="true">/</span>
-        <span class="tech-item"><img src="gambar/pixel_studio.png" alt="" width="17" height="17"> Pixel Studio</span>
-        <span class="tech-sep" aria-hidden="true">/</span>
-        <span class="tech-item">Backend Development</span>
-        <span class="tech-sep" aria-hidden="true">/</span>
-        <span class="tech-item">Game Dev (indie)</span>
-      </div>
+    <!-- ── SCROLL PROGRESS ── -->
+    <div class="scroll-progress" aria-hidden="true">
+      <span id="scrollProgress"></span>
     </div>
 
-    <!-- ABOUT -->
-    <section id="about" class="content-section">
-      <div class="section-inner">
-        <div class="section-eyebrow">
-          <span class="eyebrow-number">01</span>
-          <span>About</span>
+    <!-- ── ANNOUNCEMENT BANNER ── -->
+    <div class="pencil-banner">
+      <span class="pencil-dot" aria-hidden="true"></span>
+      Open to internship &amp; freelance opportunities — let's build something.
+      <a href="mailto:adityars.v2@gmail.com">Contact me →</a>
+    </div>
+
+    <!-- ── NAVBAR ── -->
+    <nav class="navbar" id="navbar" aria-label="Primary">
+      <a class="navbar-logo" href="#hero">
+        <img src="gambar/llyod IS WATER.gif" alt="" />
+        <span>Aditya.dev</span>
+      </a>
+      <ul class="navbar-links" id="navMenu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#pixel">Pixel Art</a></li>
+        <li>
+          <a href="Project_Tugas.html" target="_blank" rel="noopener noreferrer"
+            >Project</a
+          >
+        </li>
+
+        <li class="mobile-cta">
+          <a href="mailto:adityars.v2@gmail.com">Get in touch →</a>
+        </li>
+      </ul>
+      <a href="mailto:adityars.v2@gmail.com" class="btn btn-primary navbar-cta"
+        >Get in touch</a
+      >
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="navMenu"
+        aria-label="Open menu"
+      >
+        ☰
+      </button>
+    </nav>
+
+    <main id="main">
+      <!-- ── HERO : perspective depth scene ── -->
+      <section class="hero" id="hero" aria-labelledby="hero-title">
+        <div class="hero-scene" id="heroScene">
+          <!-- decorative depth layers (pointer parallax target) -->
+          <div class="scene-layer scene-grid" aria-hidden="true"></div>
+          <div class="scene-layer scene-aurora" aria-hidden="true"></div>
+          <div class="scene-layer scene-ring" aria-hidden="true"></div>
+          <div
+            class="scene-layer scene-orb scene-orb--a"
+            aria-hidden="true"
+          ></div>
+          <div
+            class="scene-layer scene-orb scene-orb--b"
+            aria-hidden="true"
+          ></div>
+          <div class="scene-layer scene-pixels" aria-hidden="true">
+            <span class="px-bit" style="--x: 12%; --y: 24%; --s: 8px"></span>
+            <span
+              class="px-bit px-bit--round"
+              style="--x: 22%; --y: 78%; --s: 6px; --c: var(--violet)"
+            ></span>
+            <span
+              class="px-bit"
+              style="--x: 44%; --y: 12%; --s: 6px; --o: 0.4"
+            ></span>
+            <span
+              class="px-bit px-bit--round"
+              style="--x: 86%; --y: 36%; --s: 7px; --o: 0.7"
+            ></span>
+            <span
+              class="px-bit"
+              style="
+                --x: 68%;
+                --y: 86%;
+                --s: 9px;
+                --c: var(--violet);
+                --o: 0.45;
+              "
+            ></span>
+            <span
+              class="px-bit"
+              style="--x: 94%; --y: 70%; --s: 5px; --o: 0.35"
+            ></span>
+          </div>
+
+          <!-- content plane (kept stable) -->
+          <div class="hero-shell">
+            <div class="hero-copy">
+              <p class="hero-eyebrow">
+                <span class="eyebrow-dot" aria-hidden="true"></span>
+                Junior Developer · Backend Focus
+              </p>
+
+              <h1 class="hero-title" id="hero-title">
+                Building systems<br />
+                with <span class="accent-word">logic</span><br />
+                and pixel art.
+              </h1>
+
+              <p class="hero-sub">
+                Self-taught developer majoring in Software Engineering. I write
+                clean back-end logic and craft pixel art on the side.
+              </p>
+
+              <div class="hero-actions">
+                <a href="#about" class="btn btn-primary">Learn about me</a>
+                <a
+                  href="Pixel_art.html"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn btn-ghost"
+                  >View gallery →</a
+                >
+              </div>
+
+              <div class="hero-meta">
+                <span>Backend</span>
+                <span>AI Skill maker</span>
+                <span>Pixel Artist</span>
+              </div>
+            </div>
+
+            <div class="hero-stage">
+              <div class="stage-frame">
+                <div class="stage-topbar" aria-hidden="true">
+                  <i></i><i></i><i></i>
+                  <span>profile.exe</span>
+                </div>
+                <div class="stage-media">
+                  <img
+                    src="gambar/profilAestetic.jpeg"
+                    alt="Pixel art animation of Llyod holding a glass of water"
+                    width="320"
+                    height="320"
+                    style="border-radius: 5px"
+                  />
+                </div>
+                <div class="stage-caption">
+                  <span
+                    ><strong>Aditya Ramandasswara </strong> || Fortunetry
+                  </span>
+                  <em>Studied at LP3I Karawang</em>
+                </div>
+              </div>
+              <span class="stage-chip stage-chip--1" aria-hidden="true"
+                >Backend logic</span
+              >
+              <span class="stage-chip stage-chip--2" aria-hidden="true"
+                >Pixel art</span
+              >
+            </div>
+          </div>
+
+          <!-- Scroll indicator -->
+          <div class="hero-scroll-hint" aria-hidden="true">
+            <div class="scroll-line"></div>
+            <span>scroll</span>
+          </div>
         </div>
+      </section>
 
-        <div class="about-layout">
-          <div class="about-visual reveal">
-            <div class="about-frame">
-              <img src="gambar/PROFILE.jpg" alt="Pixel art portrait" width="679" height="765">
-              <span class="frame-tag">PIXEL / 01</span>
-            </div>
-            <div class="about-facts">
-              <div class="about-fact"><span>Focus</span><strong>Back-end systems</strong></div>
-              <div class="about-fact"><span>Major</span><strong>Software Engineering</strong></div>
-              <div class="about-fact"><span>Side quest</span><strong>Indie pixel game</strong></div>
-            </div>
-          </div>
-
-          <div class="about-copy reveal" style="--d:1">
-            <h2>A developer who<br>thinks in <span class="text-accent">systems.</span></h2>
-            <p>Hi — I'm Aditya. I'm a self-taught developer majoring in Software Engineering, currently focused on back-end development and building a deeper understanding of system logic and structure.</p>
-            <p>Outside of code, I design pixel art — mostly characters from manga and manhwa — and I'm working toward building my own pixel art game from scratch.</p>
-            <div class="about-tags">
-              <span class="tag">Structured Thinking</span>
-              <span class="tag">Willing to Learn</span>
-              <span class="tag">Detail-oriented</span>
-              <span class="tag">Receptive to Critique</span>
-            </div>
-          </div>
+      <!-- ── TECH STRIP ── -->
+      <div class="tech-strip" aria-label="Tools and technologies">
+        <div class="tech-strip-inner">
+          <span class="tech-item"
+            ><img src="gambar/html.png" alt="" width="17" height="17" />
+            HTML</span
+          >
+          <span class="tech-sep" aria-hidden="true">/</span>
+          <span class="tech-item"
+            ><img src="gambar/css-3.png" alt="" width="17" height="17" />
+            CSS</span
+          >
+          <span class="tech-sep" aria-hidden="true">/</span>
+          <span class="tech-item"
+            ><img src="gambar/Python-logo.png" alt="" width="17" height="17" />
+            Python</span
+          >
+          <span class="tech-sep" aria-hidden="true">/</span>
+          <span class="tech-item"
+            ><img src="gambar/pixel_studio.png" alt="" width="17" height="17" />
+            Pixel Studio</span
+          >
+          <span class="tech-sep" aria-hidden="true">/</span>
+          <span class="tech-item">Backend Development</span>
+          <span class="tech-sep" aria-hidden="true">/</span>
         </div>
       </div>
-    </section>
 
-    <!-- SKILLS + CERTS -->
-    <section id="skills" class="content-section section-dark">
-      <div class="section-inner">
-        <div class="section-eyebrow">
-          <span class="eyebrow-number">02</span>
-          <span>Skills &amp; Certificates</span>
-        </div>
+      <!-- ABOUT -->
+      <section id="about" class="content-section">
+        <div class="section-inner">
+          <div class="section-eyebrow">
+            <span class="eyebrow-number">01</span>
+            <span>About</span>
+          </div>
 
-        <div class="skills-cert-layout">
-
-          <!-- Skills -->
-          <div class="skills-col reveal">
-            <h2 class="col-heading">What I work with</h2>
-
-            <div class="skill-block">
-              <h3 class="skill-block-label">Programming</h3>
-              <div class="skill-icons">
-                <div class="skill-icon">
-                  <img src="gambar/html.png" alt="" width="28" height="28">
-                  <span>HTML</span>
+          <div class="about-layout">
+            <div class="about-visual reveal">
+              <div class="about-frame">
+                <img
+                  src="gambar/PROFILE.jpg"
+                  alt="Pixel art portrait"
+                  width="679"
+                  height="765"
+                />
+                <span class="frame-tag">PIXEL / 01</span>
+              </div>
+              <div class="about-facts">
+                <div class="about-fact">
+                  <span>Focus</span><strong>Back-end systems</strong>
                 </div>
-                <div class="skill-icon">
-                  <img src="gambar/css-3.png" alt="" width="28" height="28">
-                  <span>CSS</span>
+                <div class="about-fact">
+                  <span>Major</span><strong>Software Engineering</strong>
                 </div>
-                <div class="skill-icon">
-                  <img src="gambar/Python-logo.png" alt="" width="28" height="28">
-                  <span>Python</span>
+                <div class="about-fact">
+                  <span>Side quest</span><strong>Indie pixel game</strong>
                 </div>
               </div>
             </div>
 
-            <div class="skill-block">
-              <h3 class="skill-block-label">Creative Tools</h3>
-              <div class="skill-icons">
-                <div class="skill-icon">
-                  <img src="gambar/pixel_studio.png" alt="" width="28" height="28">
-                  <span>Pixel Studio</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="skill-block">
-              <h3 class="skill-block-label">Soft Skills</h3>
-              <div class="softskill-list">
+            <div class="about-copy reveal" style="--d: 1">
+              <h2>
+                A developer who<br />thinks in
+                <span class="text-accent">systems.</span>
+              </h2>
+              <p>
+                Hi — I'm Aditya. I'm a self-taught developer majoring in
+                Software Engineering, currently focused on back-end development
+                and building a deeper understanding of system logic and
+                structure.
+              </p>
+              <p>
+                Outside of code, I design pixel art — mostly characters from
+                manga and manhwa — and I'm working toward building my own pixel
+                art game from scratch.
+              </p>
+              <div class="about-tags">
                 <span class="tag">Structured Thinking</span>
                 <span class="tag">Willing to Learn</span>
-                <span class="tag">Detail Awareness</span>
+                <span class="tag">Detail-oriented</span>
                 <span class="tag">Receptive to Critique</span>
               </div>
             </div>
           </div>
+        </div>
+      </section>
 
-          <!-- Certificates -->
-          <div class="cert-col reveal" style="--d:1">
-            <h2 class="col-heading">Certificates</h2>
-            <p class="col-note">Select any certificate to view it full size.</p>
-            <div class="cert-track-wrap">
-              <div class="cert-track" id="certTrack">
+      <!-- SKILLS + CERTS -->
+      <section id="skills" class="content-section section-dark">
+        <div class="section-inner">
+          <div class="section-eyebrow">
+            <span class="eyebrow-number">02</span>
+            <span>Skills &amp; Certificates</span>
+          </div>
 
-                <!--
+          <div class="skills-cert-layout">
+            <!-- Skills -->
+            <div class="skills-col reveal">
+              <h2 class="col-heading">What I work with</h2>
+
+              <div class="skill-block">
+                <h3 class="skill-block-label">Programming</h3>
+                <div class="skill-icons">
+                  <div class="skill-icon">
+                    <img src="gambar/html.png" alt="" width="28" height="28" />
+                    <span>HTML</span>
+                  </div>
+                  <div class="skill-icon">
+                    <img src="gambar/css-3.png" alt="" width="28" height="28" />
+                    <span>CSS</span>
+                  </div>
+                  <div class="skill-icon">
+                    <img
+                      src="gambar/Python-logo.png"
+                      alt=""
+                      width="28"
+                      height="28"
+                    />
+                    <span>Python</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="skill-block">
+                <h3 class="skill-block-label">Creative Tools</h3>
+                <div class="skill-icons">
+                  <div class="skill-icon">
+                    <img
+                      src="gambar/pixel_studio.png"
+                      alt=""
+                      width="28"
+                      height="28"
+                    />
+                    <span>Pixel Studio</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="skill-block">
+                <h3 class="skill-block-label">Soft Skills</h3>
+                <div class="softskill-list">
+                  <span class="tag">Structured Thinking</span>
+                  <span class="tag">Willing to Learn</span>
+                  <span class="tag">Detail Awareness</span>
+                  <span class="tag">Receptive to Critique</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certificates -->
+            <div class="cert-col reveal" style="--d: 1">
+              <h2 class="col-heading">Certificates</h2>
+              <p class="col-note">
+                Select any certificate to view it full size.
+              </p>
+              <div class="cert-track-wrap">
+                <div class="cert-track" id="certTrack">
+                  <!--
                 ╔══════════════════════════════════════════════════════╗
                 ║  TEMPLATE TAMBAH SERTIFIKAT BARU                     ║
                 ║  Copy blok di bawah, paste sebelum komentar DUPLIKAT ║
@@ -257,384 +367,872 @@
                 ╚══════════════════════════════════════════════════════╝
                 -->
 
-                <!-- KARTU ASLI -->
-                <div class="cert-card" data-img="Sertifikat/Python_basic.jpg" data-title="Python Fundamentals" data-issuer="Coddy" style="--cr:-8deg;">
-                  <div class="cert-thumb"><img src="Sertifikat/Python_basic.jpg" alt="Python Fundamentals"></div>
-                  <div class="cert-info"><span class="cert-name">Python Fundamentals</span><span class="cert-issuer-tag">Coddy</span></div>
-                </div>
-                <div class="cert-card" data-img="Sertifikat/CSS_introduction.jpg" data-title="Introduction to CSS" data-issuer="Coddy" style="--cr:6deg;">
-                  <div class="cert-thumb"><img src="Sertifikat/CSS_introduction.jpg" alt="Introduction to CSS"></div>
-                  <div class="cert-info"><span class="cert-name">Introduction to CSS</span><span class="cert-issuer-tag">Coddy</span></div>
-                </div>
-                <div class="cert-card" data-img="Sertifikat/HTML_introduction.jpg" data-title="Introduction to HTML" data-issuer="Coddy" style="--cr:-4deg;">
-                  <div class="cert-thumb"><img src="Sertifikat/HTML_introduction.jpg" alt="Introduction to HTML"></div>
-                  <div class="cert-info"><span class="cert-name">Introduction to HTML</span><span class="cert-issuer-tag">Coddy</span></div>
-                </div>
-                <div class="cert-card" data-img="Sertifikat/claude_101.jpg" data-title="Claude 101" data-issuer="Anthropic" style="--cr:11deg;">
-                  <div class="cert-thumb"><img src="Sertifikat/claude_101.jpg" alt="Claude 101"></div>
-                  <div class="cert-info"><span class="cert-name">Claude 101</span><span class="cert-issuer-tag">Anthropic</span></div>
-                </div>
-                <div class="cert-card" data-img="Sertifikat/JavaScript_Basic.png" data-title="Introduction to JavaScript" data-issuer="Coddy" style="--cr:-6deg;">
-                  <div class="cert-thumb"><img src="Sertifikat/JavaScript_Basic.png" alt="Introduction to JavaScript"></div>
-                  <div class="cert-info"><span class="cert-name">Introduction to JavaScript</span><span class="cert-issuer-tag">Coddy</span></div>
-                </div>
+                  <!-- KARTU ASLI -->
+                  <div
+                    class="cert-card"
+                    data-img="Sertifikat/Python_basic.jpg"
+                    data-title="Python Fundamentals"
+                    data-issuer="Coddy"
+                    style="--cr: -8deg"
+                  >
+                    <div class="cert-thumb">
+                      <img
+                        src="Sertifikat/Python_basic.jpg"
+                        alt="Python Fundamentals"
+                      />
+                    </div>
+                    <div class="cert-info">
+                      <span class="cert-name">Python Fundamentals</span
+                      ><span class="cert-issuer-tag">Coddy</span>
+                    </div>
+                  </div>
+                  <div
+                    class="cert-card"
+                    data-img="Sertifikat/CSS_introduction.jpg"
+                    data-title="Introduction to CSS"
+                    data-issuer="Coddy"
+                    style="--cr: 6deg"
+                  >
+                    <div class="cert-thumb">
+                      <img
+                        src="Sertifikat/CSS_introduction.jpg"
+                        alt="Introduction to CSS"
+                      />
+                    </div>
+                    <div class="cert-info">
+                      <span class="cert-name">Introduction to CSS</span
+                      ><span class="cert-issuer-tag">Coddy</span>
+                    </div>
+                  </div>
+                  <div
+                    class="cert-card"
+                    data-img="Sertifikat/HTML_introduction.jpg"
+                    data-title="Introduction to HTML"
+                    data-issuer="Coddy"
+                    style="--cr: -4deg"
+                  >
+                    <div class="cert-thumb">
+                      <img
+                        src="Sertifikat/HTML_introduction.jpg"
+                        alt="Introduction to HTML"
+                      />
+                    </div>
+                    <div class="cert-info">
+                      <span class="cert-name">Introduction to HTML</span
+                      ><span class="cert-issuer-tag">Coddy</span>
+                    </div>
+                  </div>
+                  <div
+                    class="cert-card"
+                    data-img="Sertifikat/claude_101.jpg"
+                    data-title="Claude 101"
+                    data-issuer="Anthropic"
+                    style="--cr: 11deg"
+                  >
+                    <div class="cert-thumb">
+                      <img src="Sertifikat/claude_101.jpg" alt="Claude 101" />
+                    </div>
+                    <div class="cert-info">
+                      <span class="cert-name">Claude 101</span
+                      ><span class="cert-issuer-tag">Anthropic</span>
+                    </div>
+                  </div>
+                  <div
+                    class="cert-card"
+                    data-img="Sertifikat/JavaScript basic.png"
+                    data-title="JavaScript Fundamentals"
+                    data-issuer="Coddy"
+                    style="--cr: -6deg"
+                  >
+                    <div class="cert-thumb">
+                      <img
+                        src="Sertifikat/JavaScript basic.png"
+                        alt="JavaScript Fundamentals"
+                      />
+                    </div>
+                    <div class="cert-info">
+                      <span class="cert-name">JavaScript Fundamentals</span
+                      ><span class="cert-issuer-tag">Coddy</span>
+                    </div>
+                  </div>
+                  <div
+                    class="cert-card"
+                    data-img="Sertifikat/AI_Fundamentals cred.png"
+                    data-title="Artificial Intelligence Fundamentals"
+                    data-issuer="IBM SkillsBuild"
+                    style="--cr: 8deg"
+                  >
+                    <div class="cert-thumb">
+                      <img
+                        src="Sertifikat/AI_Fundamentals cred.png"
+                        alt="Artificial Intelligence Fundamentals"
+                      />
+                    </div>
+                    <div class="cert-info">
+                      <span class="cert-name"
+                        >Artificial Intelligence Fundamentals</span
+                      ><span class="cert-issuer-tag">IBM SkillsBuild</span>
+                    </div>
+                  </div>
+                  <div
+                    class="cert-card"
+                    data-img="Sertifikat/ai-literacy.png"
+                    data-title="AI Literacy"
+                    data-issuer="IBM SkillsBuild"
+                    style="--cr: -10deg"
+                  >
+                    <div class="cert-thumb">
+                      <img
+                        src="Sertifikat/ai-literacy.png"
+                        alt="AI Literacy"
+                      />
+                    </div>
+                    <div class="cert-info">
+                      <span class="cert-name">AI Literacy</span
+                      ><span class="cert-issuer-tag">IBM SkillsBuild</span>
+                    </div>
+                  </div>
+                  <div
+                    class="cert-card"
+                    data-img="Sertifikat/Badge-Application Modenization.png"
+                    data-title="App Building with AppSheet"
+                    data-issuer="Google Cloud"
+                    style="--cr: 5deg"
+                  >
+                    <div class="cert-thumb">
+                      <img
+                        src="Sertifikat/Badge-Application Modenization.png"
+                        alt="App Building with AppSheet badge from Google Cloud"
+                      />
+                    </div>
+                    <div class="cert-info">
+                      <span class="cert-name">App Building with AppSheet</span
+                      ><span class="cert-issuer-tag">Google Cloud</span>
+                    </div>
+                  </div>
 
-                <!-- DUPLIKAT seamless loop -->
-                <div class="cert-card" data-img="Sertifikat/Python_basic.jpg" data-title="Python Fundamentals" data-issuer="Coddy" style="--cr:-8deg;" aria-hidden="true">
-                  <div class="cert-thumb"><img src="Sertifikat/Python_basic.jpg" alt=""></div>
-                  <div class="cert-info"><span class="cert-name">Python Fundamentals</span><span class="cert-issuer-tag">Coddy</span></div>
+                  <!-- DUPLIKAT seamless loop -->
+                  <div
+                    class="cert-card"
+                    data-img="Sertifikat/Python_basic.jpg"
+                    data-title="Python Fundamentals"
+                    data-issuer="Coddy"
+                    style="--cr: -8deg"
+                    aria-hidden="true"
+                  >
+                    <div class="cert-thumb">
+                      <img src="Sertifikat/Python_basic.jpg" alt="" />
+                    </div>
+                    <div class="cert-info">
+                      <span class="cert-name">Python Fundamentals</span
+                      ><span class="cert-issuer-tag">Coddy</span>
+                    </div>
+                  </div>
+                  <div
+                    class="cert-card"
+                    data-img="Sertifikat/CSS_introduction.jpg"
+                    data-title="Introduction to CSS"
+                    data-issuer="Coddy"
+                    style="--cr: 6deg"
+                    aria-hidden="true"
+                  >
+                    <div class="cert-thumb">
+                      <img src="Sertifikat/CSS_introduction.jpg" alt="" />
+                    </div>
+                    <div class="cert-info">
+                      <span class="cert-name">Introduction to CSS</span
+                      ><span class="cert-issuer-tag">Coddy</span>
+                    </div>
+                  </div>
+                  <div
+                    class="cert-card"
+                    data-img="Sertifikat/HTML_introduction.jpg"
+                    data-title="Introduction to HTML"
+                    data-issuer="Coddy"
+                    style="--cr: -4deg"
+                    aria-hidden="true"
+                  >
+                    <div class="cert-thumb">
+                      <img src="Sertifikat/HTML_introduction.jpg" alt="" />
+                    </div>
+                    <div class="cert-info">
+                      <span class="cert-name">Introduction to HTML</span
+                      ><span class="cert-issuer-tag">Coddy</span>
+                    </div>
+                  </div>
+                  <div
+                    class="cert-card"
+                    data-img="Sertifikat/claude_101.jpg"
+                    data-title="Claude 101"
+                    data-issuer="Anthropic"
+                    style="--cr: 11deg"
+                    aria-hidden="true"
+                  >
+                    <div class="cert-thumb">
+                      <img src="Sertifikat/claude_101.jpg" alt="" />
+                    </div>
+                    <div class="cert-info">
+                      <span class="cert-name">Claude 101</span
+                      ><span class="cert-issuer-tag">Anthropic</span>
+                    </div>
+                  </div>
+                  <div
+                    class="cert-card"
+                    data-img="Sertifikat/JavaScript basic.png"
+                    data-title="JavaScript Fundamentals"
+                    data-issuer="Coddy"
+                    style="--cr: -6deg"
+                    aria-hidden="true"
+                  >
+                    <div class="cert-thumb">
+                      <img src="Sertifikat/JavaScript basic.png" alt="" />
+                    </div>
+                    <div class="cert-info">
+                      <span class="cert-name">JavaScript Fundamentals</span
+                      ><span class="cert-issuer-tag">Coddy</span>
+                    </div>
+                  </div>
+                  <div
+                    class="cert-card"
+                    data-img="Sertifikat/AI_Fundamentals cred.png"
+                    data-title="Artificial Intelligence Fundamentals"
+                    data-issuer="IBM SkillsBuild"
+                    style="--cr: 8deg"
+                    aria-hidden="true"
+                  >
+                    <div class="cert-thumb">
+                      <img src="Sertifikat/AI_Fundamentals cred.png" alt="" />
+                    </div>
+                    <div class="cert-info">
+                      <span class="cert-name"
+                        >Artificial Intelligence Fundamentals</span
+                      ><span class="cert-issuer-tag">IBM SkillsBuild</span>
+                    </div>
+                  </div>
+                  <div
+                    class="cert-card"
+                    data-img="Sertifikat/ai-literacy.png"
+                    data-title="AI Literacy"
+                    data-issuer="IBM SkillsBuild"
+                    style="--cr: -10deg"
+                    aria-hidden="true"
+                  >
+                    <div class="cert-thumb">
+                      <img src="Sertifikat/ai-literacy.png" alt="" />
+                    </div>
+                    <div class="cert-info">
+                      <span class="cert-name">AI Literacy</span
+                      ><span class="cert-issuer-tag">IBM SkillsBuild</span>
+                    </div>
+                  </div>
+                  <div
+                    class="cert-card"
+                    data-img="Sertifikat/Badge-Application Modenization.png"
+                    data-title="App Building with AppSheet"
+                    data-issuer="Google Cloud"
+                    style="--cr: 5deg"
+                    aria-hidden="true"
+                  >
+                    <div class="cert-thumb">
+                      <img
+                        src="Sertifikat/Badge-Application Modenization.png"
+                        alt=""
+                      />
+                    </div>
+                    <div class="cert-info">
+                      <span class="cert-name">App Building with AppSheet</span
+                      ><span class="cert-issuer-tag">Google Cloud</span>
+                    </div>
+                  </div>
                 </div>
-                <div class="cert-card" data-img="Sertifikat/CSS_introduction.jpg" data-title="Introduction to CSS" data-issuer="Coddy" style="--cr:6deg;" aria-hidden="true">
-                  <div class="cert-thumb"><img src="Sertifikat/CSS_introduction.jpg" alt=""></div>
-                  <div class="cert-info"><span class="cert-name">Introduction to CSS</span><span class="cert-issuer-tag">Coddy</span></div>
-                </div>
-                <div class="cert-card" data-img="Sertifikat/HTML_introduction.jpg" data-title="Introduction to HTML" data-issuer="Coddy" style="--cr:-4deg;" aria-hidden="true">
-                  <div class="cert-thumb"><img src="Sertifikat/HTML_introduction.jpg" alt=""></div>
-                  <div class="cert-info"><span class="cert-name">Introduction to HTML</span><span class="cert-issuer-tag">Coddy</span></div>
-                </div>
-                <div class="cert-card" data-img="Sertifikat/claude_101.jpg" data-title="Claude 101" data-issuer="Anthropic" style="--cr:11deg;" aria-hidden="true">
-                  <div class="cert-thumb"><img src="Sertifikat/claude_101.jpg" alt=""></div>
-                  <div class="cert-info"><span class="cert-name">Claude 101</span><span class="cert-issuer-tag">Anthropic</span></div>
-                </div>
-                <div class="cert-card" data-img="Sertifikat/JavaScript_Basic.png" data-title="Introduction to JavaScript" data-issuer="Coddy" style="--cr:-6deg;" aria-hidden="true">
-                  <div class="cert-thumb"><img src="Sertifikat/JavaScript_Basic.png" alt=""></div>
-                  <div class="cert-info"><span class="cert-name">Introduction to JavaScript</span><span class="cert-issuer-tag">Coddy</span></div>
-                </div>
+              </div>
+              <p class="cert-hint">Auto-scrolling · pauses on hover or focus</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
+      <!-- PIXEL ART -->
+      <section id="pixel" class="content-section">
+        <div class="section-inner">
+          <div class="section-eyebrow">
+            <span class="eyebrow-number">03</span>
+            <span>Pixel Art</span>
+          </div>
+
+          <div class="pixel-layout">
+            <div class="pixel-copy reveal">
+              <h2>
+                Characters built<br />one pixel<br />at a
+                <span class="text-accent">time.</span>
+              </h2>
+              <p>
+                I create pixel art of characters from manga and manhwa I read.
+                Each piece is animated or illustrated using Pixel Studio.
+              </p>
+              <p>
+                What starts as a grid of squares becomes a character with
+                weight, colour, and motion.
+              </p>
+              <div class="pixel-meta">
+                <span>Pixel Studio</span>
+                <span>Character art</span>
+                <span>Sprite animation</span>
+              </div>
+              <a
+                href="Pixel_art.html"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-primary"
+                style="margin-top: 28px"
+              >
+                Open gallery →
+              </a>
+            </div>
+
+            <div class="pixel-stage reveal" style="--d: 1">
+              <div class="pixel-float pixel-float--a" aria-hidden="true">
+                <img
+                  src="character_pixel/aela_large.png"
+                  alt=""
+                  width="92"
+                  height="92"
+                />
+              </div>
+              <div class="pixel-preview-card">
+                <img
+                  src="gambar/scrolll_FULL.png"
+                  alt="Pixel art animation — Llyod"
+                  width="640"
+                  height="640"
+                />
+                <div class="pixel-preview-label">
+                  <span>Ma-Pixel Banner</span>
+                </div>
+              </div>
+              <div class="pixel-float pixel-float--b" aria-hidden="true">
+                <img
+                  src="character_pixel/corin_sorry.png"
+                  alt=""
+                  width="78"
+                  height="78"
+                />
               </div>
             </div>
-            <p class="cert-hint">Auto-scrolling · pauses on hover or focus</p>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- PIXEL ART -->
-    <section id="pixel" class="content-section">
-      <div class="section-inner">
-        <div class="section-eyebrow">
-          <span class="eyebrow-number">03</span>
-          <span>Pixel Art</span>
-        </div>
-
-        <div class="pixel-layout">
-          <div class="pixel-copy reveal">
-            <h2>Characters built<br>one pixel<br>at a <span class="text-accent">time.</span></h2>
-            <p>I create pixel art of characters from manga and manhwa I read. Each piece is animated or illustrated using Pixel Studio.</p>
-            <p>What starts as a grid of squares becomes a character with weight, colour, and motion.</p>
-            <div class="pixel-meta">
-              <span>Pixel Studio</span>
-              <span>Character art</span>
-              <span>Sprite animation</span>
-            </div>
-            <a href="Pixel_art.html" target="_blank" rel="noopener" class="btn btn-primary" style="margin-top:28px;">
-              Open gallery →
-            </a>
-          </div>
-
-          <div class="pixel-stage reveal" style="--d:1">
-            <div class="pixel-float pixel-float--a" aria-hidden="true">
-              <img src="character_pixel/aela_large.png" alt="" width="92" height="92">
-            </div>
-            <div class="pixel-preview-card">
-              <img src="gambar/llyod IS WATER.gif" alt="Pixel art animation — Llyod" width="640" height="640">
-              <div class="pixel-preview-label">
-                <span>Llyod · The Greatest Estate Developer</span>
-              </div>
-            </div>
-            <div class="pixel-float pixel-float--b" aria-hidden="true">
-              <img src="character_pixel/corin_sorry.png" alt="" width="78" height="78">
-            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- CONTACT -->
-    <section class="contact-band" aria-labelledby="contact-title">
-      <div class="contact-inner">
-        <p class="contact-eyebrow">Open to internship &amp; freelance</p>
-        <h2 id="contact-title">Let's build something<br>worth shipping.</h2>
-        <div class="contact-actions">
-          <a href="mailto:adityars.v2@gmail.com" class="btn btn-primary">adityars.v2@gmail.com</a>
-          <a href="Pixel_art.html" target="_blank" rel="noopener" class="btn btn-ghost">See the pixel art →</a>
+      <!-- CONTACT -->
+      <section class="contact-band" aria-labelledby="contact-title">
+        <div class="contact-inner">
+          <p class="contact-eyebrow">Open to internship &amp; freelance</p>
+          <h2 id="contact-title">Let's build something<br />worth shipping.</h2>
+          <div class="contact-actions">
+            <a href="mailto:adityars.v2@gmail.com" class="btn btn-primary"
+              >adityars.v2@gmail.com</a
+            >
+            <a
+              href="Pixel_art.html"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-ghost"
+              >See the pixel art →</a
+            >
+          </div>
+
+          <div class="find-me">
+            <p class="find-me-label">Find me</p>
+            <nav class="find-links" aria-label="Online profiles">
+              <a
+                class="find-row"
+                href="https://github.com/Fortunetry"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub @Fortunetry (opens in a new tab)"
+              >
+                <span class="find-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false">
+                    <path
+                      d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+                    />
+                  </svg>
+                </span>
+                <span class="find-meta">
+                  <span class="find-name">GitHub</span>
+                  <span class="find-handle">@Fortunetry</span>
+                </span>
+                <span class="find-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" focusable="false">
+                    <path d="M5 11 11 5M6 5h5v5" />
+                  </svg>
+                </span>
+                <span class="find-spark" aria-hidden="true">
+                  <svg class="fs-1" viewBox="0 0 24 24" focusable="false">
+                    <path
+                      d="M12 1.5 14.4 9.6 22.5 12 14.4 14.4 12 22.5 9.6 14.4 1.5 12 9.6 9.6Z"
+                    />
+                  </svg>
+                  <svg class="fs-2" viewBox="0 0 24 24" focusable="false">
+                    <path
+                      d="M12 1.5 14.4 9.6 22.5 12 14.4 14.4 12 22.5 9.6 14.4 1.5 12 9.6 9.6Z"
+                    />
+                  </svg>
+                  <svg class="fs-3" viewBox="0 0 24 24" focusable="false">
+                    <path
+                      d="M12 1.5 14.4 9.6 22.5 12 14.4 14.4 12 22.5 9.6 14.4 1.5 12 9.6 9.6Z"
+                    />
+                  </svg>
+                  <svg class="fs-4" viewBox="0 0 24 24" focusable="false">
+                    <path
+                      d="M12 1.5 14.4 9.6 22.5 12 14.4 14.4 12 22.5 9.6 14.4 1.5 12 9.6 9.6Z"
+                    />
+                  </svg>
+                </span>
+              </a>
+
+              <a
+                class="find-row"
+                href="https://www.credly.com/users/aditya-ramandasswara"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Credly @aditya-ramandasswara (opens in a new tab)"
+              >
+                <span class="find-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false">
+                    <path
+                      d="M23.8 13.154a.299.299 0 0 0-.101-.024.407.407 0 0 0-.202.048c-.06.028-.092.08-.127.136-.087.128-.15.268-.226.4-.107.187-.246.351-.38.515-.135.156-.286.291-.424.44-.028.027-.072.043-.107.027-.028-.016-.036-.056-.032-.088.04-.38.075-.763.123-1.138.02-.172.043-.336.063-.512.028-.247.056-.487.087-.735l.234-1.824c.02-.128.032-.372-.135-.52a.446.446 0 0 0-.233-.116.46.46 0 0 0-.254.06c-.226.16-.297.504-.365.76-.142.603-.178 1.241-.471 1.804a1.772 1.772 0 0 1-.202.316.668.668 0 0 1-.186.18.332.332 0 0 1-.246.051.365.365 0 0 1-.238-.207.871.87 0 0 1-.063-.324 4.499 4.499 0 0 1 .24-1.585c.045-.132.089-.252.104-.383.028-.156.028-.38-.114-.516-.131-.128-.337-.18-.504-.128-.194.056-.31.244-.372.392-.198.463-.25.95-.317 1.446-.044.327-.127.64-.293.926a2.717 2.717 0 0 1-.603.72c-.118.087-.222.123-.328.107a.376.376 0 0 1-.278-.208.875.875 0 0 1-.095-.315 3.361 3.36 0 0 1-.036-.616c.004-.223 0-.44.044-.658.075-.39.678-1.937.808-2.345.135-.407.262-.823.353-1.246.08-.38.123-.767.11-1.15-.007-.277-.07-.576-.288-.736a.611.61 0 0 0-.603-.048.968.968 0 0 0-.455.428 2.53 2.53 0 0 0-.226.59 12.01 12.01 0 0 0-.266 1.29c-.071.429-.138.848-.206 1.268-.06.355-.206 1.614-.261 1.88-.06.272-.175.54-.301.787-.131.268-.258.536-.408.791a.694.694 0 0 1-.175.224c-.08.06-.182.088-.27.048-.102-.048-.146-.176-.166-.292-.075-.435-.012-.875.072-1.302.083-.431.44-2.4.519-2.851.099-.532.24-1.05.285-1.59.028-.388.09-.88-.202-1.187-.115-.136-.31-.16-.44-.136-.174.036-.31.176-.388.296-.1.128-.186.28-.258.467-.115.284-.186.615-.261.91l-.032.129c-.083.383-.143.77-.186 1.162a16.95 16.948 0 0 0-.06.632c-.008.1-.016.203-.027.307 0 .08.007.168-.028.244a.304.304 0 0 1-.052.068c-.08.072-.202.06-.31.056-.557-.016-1.045.3-1.35.755-.18.252-.281.542-.39.834-.01.048-.034.1-.054.152-.051.143-.13.327-.222.511a3.037 3.037 0 0 1-.317.46 3.285 3.285 0 0 1-.384.41 1.123 1.123 0 0 1-.515.26c-.174.04-.384-.043-.543-.203a.916.916 0 0 1-.206-.54c-.004-.055-.004-.115.028-.163.05-.068.146-.072.23-.076a1.623 1.623 0 0 0 1.375-1.015c.138-.34.178-.698.122-1.046a1.193 1.193 0 0 0-.19-.48.9.9 0 0 0-.396-.323c-.293-.14-.658-.127-1.01.004-.575.232-.951.74-1.134 1.562l-.02.088c-.114.487-.23 1-.582 1.354-.127.12-.261.163-.368.143-.044-.004-.08-.04-.103-.075-.096-.16.003-.532.15-1a4.1 4.1 0 0 0 .1-.366.925.925 0 0 0-.108-.495.783.783 0 0 0-.372-.324c-.143-.064-.31-.06-.468-.06h-.047c-.044 0-.103 0-.151-.012a.215.215 0 0 1-.147-.127.485.485 0 0 1 .016-.232c.004-.02.012-.048.016-.072a.368.368 0 0 0-.162-.412.509.509 0 0 0-.468-.036.768.768 0 0 0-.364.348.769.769 0 0 0-.103.48c.04.13.07.32.043.475-.055.28-.222.51-.384.74-.04.05-.072.106-.107.16a4.96 4.96 0 0 1-.706.825c-.372.335-.804.575-1.232.67-.745.165-1.506-.06-1.91-.734-.222-.38-.32-.827-.348-1.266a5.425 5.425 0 0 1 .424-2.516c.328-.76.816-1.52 1.715-1.614.353-.04.753.083.912.4.115.23.075.506 0 .75-.072.244-.175.49-.18.75-.003.26.124.54.37.616.238.072.495-.08.634-.29.138-.21.186-.46.245-.704a6.282 6.281 0 0 1 .662-1.634c.139-.236.297-.488.254-.76a.543.543 0 0 0-.373-.415.543.543 0 0 0-.535.144c-.134.148-.206.371-.387.43-.17.06-.35-.055-.507-.134-.6-.32-1.336-.312-1.963-.048-.634.25-1.146.735-1.526 1.294C.462 8.53.098 9.508.022 10.48c-.027.34-.031.695 0 1.038.036.46.1.854.214 1.206.139.423.317.79.547 1.094.266.34.587.6.94.747.372.148.784.22 1.192.208a3.172 3.172 0 0 0 1.177-.283 4.29 4.29 0 0 0 1.026-.68c.309-.26.594-.559.84-.89.162-.224.309-.46.44-.708a4.83 4.83 0 0 0 .178-.383c.044-.104.087-.215.202-.26.056-.043.15-.02.202.013.064.04.115.075.135.135.048.116.02.232-.004.332v.012c-.028.1-.055.203-.091.303-.14.424-.238.811-.16 1.195.045.207.128.387.25.527a.84.84 0 0 0 .504.264c.246.04.51-.028.725-.132.143-.068.278-.156.397-.26.06-.06.122-.12.174-.184.044-.06.087-.147.178-.143a.15.15 0 0 1 .107.064c.028.031.04.071.06.115.23.52.776.84 1.335.84h.07c.27 0 .556-.093.79-.22.27-.14.48-.348.7-.552.02-.016.045-.04.073-.044.035-.008.07.012.099.044a.26.26 0 0 1 .047.1c.135.34.46.6.824.66a1.1 1.1 0 0 0 .99-.356c.056-.06.104-.128.167-.176.064-.044.15-.076.222-.044.107.04.135.164.182.268.107.235.357.371.615.375.289 0 .554-.148.764-.34.195-.183.353-.399.516-.61a.328.328 0 0 1 .106-.096c.04-.024.096-.028.13 0 .033.024.045.06.06.091.163.4.587.652 1.01.648.417-.004.809-.224 1.103-.516.095-.092.194-.2.32-.21.14-.017.207.114.254.22.072.142.115.238.25.338.158.116.36.152.547.1.17-.04.34-.156.47-.316.072-.088.112-.204.19-.284.092-.087.132.028.136.1.016.116.016.236.008.352-.016.236-.052.471-.08.703-.011.068-.02.136-.063.188-.06.068-.166.08-.253.064a2.898 2.898 0 0 0-.321-.028l-.14-.016c-.201-.012-.4-.036-.61-.044h-.185c-.404 0-.733.048-1.03.16-.48.187-.852.57-1.003 1.018a1.305 1.305 0 0 0-.052.64c.04.203.13.403.282.587.265.315.68.515 1.149.543.408.02.852-.064 1.292-.26.848-.367 1.482-1.094 1.696-1.95 0-.02.01-.039.023-.043.298-.104.57-.248.813-.428.245-.187.467-.399.65-.643.09-.12.174-.243.253-.37.07-.125.13-.257.202-.38a.906.906 0 0 0 .13-.316.411.411 0 0 0-.05-.328.257.257 0 0 0-.135-.124m-13.68-1.63c.017-.071.045-.14.06-.206a1.9 1.9 0 0 1 .262-.504c.04-.048.08-.1.135-.136a.246.246 0 0 1 .186-.048c.107.02.183.128.202.236.032.18-.04.396-.114.555a1.097 1.097 0 0 1-.31.415c-.06.044-.114.088-.178.116-.028.008-.063.028-.115.028h-.016c-.055 0-.114-.028-.126-.088a.827.827 0 0 1 .015-.367m4.308-.184c-.004.072-.024.148-.028.223a4.91 4.91 0 0 0 0 .779c.012.152.047.3-.016.444a1.069 1.069 0 0 1-.567.643.555.555 0 0 1-.245.056c-.02 0-.04-.004-.06-.004-.12 0-.214-.092-.265-.18a.871.87 0 0 1-.1-.272 2.129 2.129 0 0 1 .072-1.122c.08-.22.202-.435.38-.594a.874.874 0 0 1 .563-.24.31.31 0 0 1 .206.064c.04.044.06.104.056.164a.05.05 0 0 1 .004.04m6.43 4.653c-.015.044-.06.104-.08.14-.042.08-.102.163-.161.235a2.562 2.562 0 0 1-.317.304c-.238.18-.503.311-.777.387a2.025 2.025 0 0 1-.487.072h-.04a.795.795 0 0 1-.515-.18.433.433 0 0 1-.158-.25.537.537 0 0 1 .047-.305.776.776 0 0 1 .38-.383c.326-.16.682-.176 1.019-.16.139.004.265.012.4.02.107.004.218.012.325.024.056 0 .115.004.17.012.044.004.092-.004.135.008.06.004.068.036.06.076"
+                    />
+                  </svg>
+                </span>
+                <span class="find-meta">
+                  <span class="find-name">Credly</span>
+                  <span class="find-handle">@aditya-ramandasswara</span>
+                </span>
+                <span class="find-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" focusable="false">
+                    <path d="M5 11 11 5M6 5h5v5" />
+                  </svg>
+                </span>
+                <span class="find-spark" aria-hidden="true">
+                  <svg class="fs-1" viewBox="0 0 24 24" focusable="false">
+                    <path
+                      d="M12 1.5 14.4 9.6 22.5 12 14.4 14.4 12 22.5 9.6 14.4 1.5 12 9.6 9.6Z"
+                    />
+                  </svg>
+                  <svg class="fs-2" viewBox="0 0 24 24" focusable="false">
+                    <path
+                      d="M12 1.5 14.4 9.6 22.5 12 14.4 14.4 12 22.5 9.6 14.4 1.5 12 9.6 9.6Z"
+                    />
+                  </svg>
+                  <svg class="fs-3" viewBox="0 0 24 24" focusable="false">
+                    <path
+                      d="M12 1.5 14.4 9.6 22.5 12 14.4 14.4 12 22.5 9.6 14.4 1.5 12 9.6 9.6Z"
+                    />
+                  </svg>
+                  <svg class="fs-4" viewBox="0 0 24 24" focusable="false">
+                    <path
+                      d="M12 1.5 14.4 9.6 22.5 12 14.4 14.4 12 22.5 9.6 14.4 1.5 12 9.6 9.6Z"
+                    />
+                  </svg>
+                </span>
+              </a>
+
+              <a
+                class="find-row"
+                href="https://www.agensi.io/creators/aditya-rs"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Agensi.io @aditya-rs (opens in a new tab)"
+              >
+                <span
+                  class="find-icon find-icon--letter"
+                  aria-hidden="true"
+                ></span>
+                <span class="find-meta">
+                  <span class="find-name">Agensi.io</span>
+                  <span class="find-handle">@aditya-rs</span>
+                </span>
+                <span class="find-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" focusable="false">
+                    <path d="M5 11 11 5M6 5h5v5" />
+                  </svg>
+                </span>
+                <span class="find-spark" aria-hidden="true">
+                  <svg class="fs-1" viewBox="0 0 24 24" focusable="false">
+                    <path
+                      d="M12 1.5 14.4 9.6 22.5 12 14.4 14.4 12 22.5 9.6 14.4 1.5 12 9.6 9.6Z"
+                    />
+                  </svg>
+                  <svg class="fs-2" viewBox="0 0 24 24" focusable="false">
+                    <path
+                      d="M12 1.5 14.4 9.6 22.5 12 14.4 14.4 12 22.5 9.6 14.4 1.5 12 9.6 9.6Z"
+                    />
+                  </svg>
+                  <svg class="fs-3" viewBox="0 0 24 24" focusable="false">
+                    <path
+                      d="M12 1.5 14.4 9.6 22.5 12 14.4 14.4 12 22.5 9.6 14.4 1.5 12 9.6 9.6Z"
+                    />
+                  </svg>
+                  <svg class="fs-4" viewBox="0 0 24 24" focusable="false">
+                    <path
+                      d="M12 1.5 14.4 9.6 22.5 12 14.4 14.4 12 22.5 9.6 14.4 1.5 12 9.6 9.6Z"
+                    />
+                  </svg>
+                </span>
+              </a>
+            </nav>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ── FOOTER ── -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-left">
+          <a class="navbar-logo" href="#hero">
+            <img src="gambar/llyod IS WATER.gif" alt="" />
+            <span>Aditya.dev</span>
+          </a>
+          <p class="footer-bio">Junior developer · Backend focus · Pixel art</p>
         </div>
       </div>
-    </section>
-
-  </main>
-
-  <!-- ── FOOTER ── -->
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <div class="footer-left">
-        <a class="navbar-logo" href="#hero">
-          <img src="gambar/llyod IS WATER.gif" alt="">
-          <span>Aditya.dev</span>
-        </a>
-        <p class="footer-bio">Junior developer · Backend focus · Pixel art</p>
+      <div class="footer-bottom">
+        <span>© 2026 Aditya Ramandasswara. All rights reserved.</span>
       </div>
-      <div class="footer-right">
-        <div class="footer-contact-row">
-          <img src="gambar/gmail.png" alt="" class="footer-icon" width="16" height="16">
-          <a href="mailto:adityars.v2@gmail.com">adityars.v2@gmail.com</a>
+    </footer>
+
+    <!-- ── CERT MODAL ── -->
+    <div
+      id="certModal"
+      class="cert-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="certModalTitle"
+    >
+      <div class="cert-modal-backdrop" id="certModalBackdrop"></div>
+      <div class="cert-modal-box">
+        <div class="cert-modal-header">
+          <div class="cert-modal-meta">
+            <span class="cert-modal-issuer" id="certModalIssuer"></span>
+            <span class="cert-modal-title" id="certModalTitle"></span>
+          </div>
+          <div class="cert-modal-actions">
+            <a
+              id="certModalDownload"
+              href="#"
+              download
+              class="btn btn-ghost cert-dl-btn"
+              >Download ↓</a
+            >
+            <button
+              class="cert-modal-close"
+              id="certModalClose"
+              aria-label="Close"
+            >
+              ✕
+            </button>
+          </div>
+        </div>
+        <div class="cert-modal-body">
+          <img id="certModalImg" src="" alt="Certificate" />
         </div>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>© 2026 Aditya Ramandasswara. All rights reserved.</span>
-    </div>
-  </footer>
 
-  <!-- ── CERT MODAL ── -->
-  <div id="certModal" class="cert-modal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
-    <div class="cert-modal-backdrop" id="certModalBackdrop"></div>
-    <div class="cert-modal-box">
-      <div class="cert-modal-header">
-        <div class="cert-modal-meta">
-          <span class="cert-modal-issuer" id="certModalIssuer"></span>
-          <span class="cert-modal-title"  id="certModalTitle"></span>
-        </div>
-        <div class="cert-modal-actions">
-          <a id="certModalDownload" href="#" download class="btn btn-ghost cert-dl-btn">Download ↓</a>
-          <button class="cert-modal-close" id="certModalClose" aria-label="Close">✕</button>
-        </div>
-      </div>
-      <div class="cert-modal-body">
-        <img id="certModalImg" src="" alt="Certificate">
-      </div>
-    </div>
-  </div>
+    <script>
+      (function () {
+        "use strict";
 
-  <script>
-    (function () {
-      'use strict';
+        var prefersReduced = window.matchMedia(
+          "(prefers-reduced-motion: reduce)",
+        );
+        var finePointer = window.matchMedia(
+          "(hover: hover) and (pointer: fine)",
+        );
 
-      var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-      var finePointer   = window.matchMedia('(hover: hover) and (pointer: fine)');
+        /* ── NAVBAR scroll state ── */
+        var navbar = document.getElementById("navbar");
+        var progressBar = document.getElementById("scrollProgress");
+        var ticking = false;
 
-      /* ── NAVBAR scroll state ── */
-      var navbar = document.getElementById('navbar');
-      var progressBar = document.getElementById('scrollProgress');
-      var ticking = false;
+        function onScroll() {
+          if (ticking) return;
+          ticking = true;
+          requestAnimationFrame(function () {
+            var y = window.scrollY || window.pageYOffset;
+            navbar.classList.toggle("scrolled", y > 40);
 
-      function onScroll() {
-        if (ticking) return;
-        ticking = true;
-        requestAnimationFrame(function () {
-          var y = window.scrollY || window.pageYOffset;
-          navbar.classList.toggle('scrolled', y > 40);
+            var doc = document.documentElement;
+            var max = doc.scrollHeight - window.innerHeight;
+            var p = max > 0 ? Math.min(1, Math.max(0, y / max)) : 0;
+            if (progressBar)
+              progressBar.style.transform = "scaleX(" + p.toFixed(4) + ")";
 
-          var doc = document.documentElement;
-          var max = doc.scrollHeight - window.innerHeight;
-          var p = max > 0 ? Math.min(1, Math.max(0, y / max)) : 0;
-          if (progressBar) progressBar.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+            ticking = false;
+          });
+        }
+        window.addEventListener("scroll", onScroll, { passive: true });
+        onScroll();
 
-          ticking = false;
-        });
-      }
-      window.addEventListener('scroll', onScroll, { passive: true });
-      onScroll();
+        /* ── MOBILE NAV MENU ── */
+        var navToggle = document.getElementById("navToggle");
+        var navMenu = document.getElementById("navMenu");
+        if (navToggle && navMenu) {
+          var setMenu = function (open) {
+            navMenu.classList.toggle("open", open);
+            navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+            navToggle.setAttribute(
+              "aria-label",
+              open ? "Close menu" : "Open menu",
+            );
+            navToggle.textContent = open ? "✕" : "☰";
+          };
+          navToggle.addEventListener("click", function () {
+            setMenu(!navMenu.classList.contains("open"));
+          });
+          navMenu.addEventListener("click", function (e) {
+            if (e.target.closest("a")) setMenu(false);
+          });
+          document.addEventListener("keydown", function (e) {
+            if (e.key === "Escape") setMenu(false);
+          });
+          document.addEventListener("click", function (e) {
+            if (!e.target.closest(".navbar")) setMenu(false);
+          });
+          window.addEventListener(
+            "resize",
+            function () {
+              if (window.innerWidth > 900) setMenu(false);
+            },
+            { passive: true },
+          );
+        }
 
-      /* ── MOBILE NAV MENU ── */
-      var navToggle = document.getElementById('navToggle');
-      var navMenu = document.getElementById('navMenu');
-      if (navToggle && navMenu) {
-        var setMenu = function (open) {
-          navMenu.classList.toggle('open', open);
-          navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-          navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-          navToggle.textContent = open ? '✕' : '☰';
-        };
-        navToggle.addEventListener('click', function () {
-          setMenu(!navMenu.classList.contains('open'));
-        });
-        navMenu.addEventListener('click', function (e) {
-          if (e.target.closest('a')) setMenu(false);
-        });
-        document.addEventListener('keydown', function (e) {
-          if (e.key === 'Escape') setMenu(false);
-        });
-        document.addEventListener('click', function (e) {
-          if (!e.target.closest('.navbar')) setMenu(false);
-        });
-        window.addEventListener('resize', function () {
-          if (window.innerWidth > 900) setMenu(false);
-        }, { passive: true });
-      }
+        /* ── SECTION REVEAL (progressive enhancement) ── */
+        var revealEls = document.querySelectorAll(".reveal");
+        if ("IntersectionObserver" in window) {
+          document.documentElement.classList.add("reveal-on");
+          var ro = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("is-visible");
+                  ro.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12, rootMargin: "0px 0px -8% 0px" },
+          );
+          revealEls.forEach(function (el) {
+            ro.observe(el);
+          });
+        } else {
+          revealEls.forEach(function (el) {
+            el.classList.add("is-visible");
+          });
+        }
 
-      /* ── SECTION REVEAL (progressive enhancement) ── */
-      var revealEls = document.querySelectorAll('.reveal');
-      if ('IntersectionObserver' in window) {
-        document.documentElement.classList.add('reveal-on');
-        var ro = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('is-visible');
-              ro.unobserve(entry.target);
+        /* ── HERO POINTER PARALLAX ── */
+        var scene = document.getElementById("heroScene");
+        if (scene) {
+          var target = { x: 0, y: 0 };
+          var current = { x: 0, y: 0 };
+          var raf = null;
+          var enabled = false;
+
+          function render() {
+            current.x += (target.x - current.x) * 0.12;
+            current.y += (target.y - current.y) * 0.12;
+            scene.style.setProperty("--mx", current.x.toFixed(3));
+            scene.style.setProperty("--my", current.y.toFixed(3));
+            if (
+              Math.abs(target.x - current.x) > 0.001 ||
+              Math.abs(target.y - current.y) > 0.001
+            ) {
+              raf = requestAnimationFrame(render);
+            } else {
+              raf = null;
+            }
+          }
+          function kick() {
+            if (raf === null) raf = requestAnimationFrame(render);
+          }
+
+          var bounds = null;
+          function measure() {
+            bounds = scene.getBoundingClientRect();
+          }
+
+          function onPointerMove(e) {
+            if (!bounds) measure();
+            var nx = ((e.clientX - bounds.left) / bounds.width) * 2 - 1;
+            var ny = ((e.clientY - bounds.top) / bounds.height) * 2 - 1;
+            target.x = Math.max(-1, Math.min(1, nx));
+            target.y = Math.max(-1, Math.min(1, ny));
+            kick();
+          }
+          function onPointerLeave() {
+            target.x = 0;
+            target.y = 0;
+            kick();
+          }
+          function enable() {
+            if (enabled) return;
+            enabled = true;
+            measure();
+            scene.addEventListener("pointermove", onPointerMove, {
+              passive: true,
+            });
+            scene.addEventListener("pointerleave", onPointerLeave, {
+              passive: true,
+            });
+            scene.addEventListener("pointerenter", measure, { passive: true });
+            window.addEventListener("resize", measure, { passive: true });
+          }
+          function disable() {
+            if (!enabled) return;
+            enabled = false;
+            scene.removeEventListener("pointermove", onPointerMove);
+            scene.removeEventListener("pointerleave", onPointerLeave);
+            scene.removeEventListener("pointerenter", measure);
+            window.removeEventListener("resize", measure);
+            target.x = target.y = current.x = current.y = 0;
+            scene.style.setProperty("--mx", "0");
+            scene.style.setProperty("--my", "0");
+          }
+          function sync() {
+            if (finePointer.matches && !prefersReduced.matches) enable();
+            else disable();
+          }
+          sync();
+          if (prefersReduced.addEventListener) {
+            prefersReduced.addEventListener("change", sync);
+            finePointer.addEventListener("change", sync);
+          } else if (prefersReduced.addListener) {
+            prefersReduced.addListener(sync);
+            finePointer.addListener(sync);
+          }
+        }
+
+        /* ── CERT CARDS : keyboard support + modal ── */
+        var modal = document.getElementById("certModal");
+        var backdrop = document.getElementById("certModalBackdrop");
+        var imgEl = document.getElementById("certModalImg");
+        var closeBtn = document.getElementById("certModalClose");
+        var dlBtn = document.getElementById("certModalDownload");
+        var titleEl = document.getElementById("certModalTitle");
+        var issuerEl = document.getElementById("certModalIssuer");
+        var lastFocus = null;
+
+        document
+          .querySelectorAll(".cert-card[data-img]")
+          .forEach(function (card) {
+            if (card.getAttribute("aria-hidden") === "true") return;
+            card.tabIndex = 0;
+            card.setAttribute("role", "button");
+            card.setAttribute(
+              "aria-label",
+              "View certificate: " + (card.dataset.title || "Certificate"),
+            );
+          });
+
+        function openModal(src, title, issuer) {
+          lastFocus = document.activeElement;
+          titleEl.textContent = title;
+          issuerEl.textContent = issuer;
+          imgEl.src = src;
+          imgEl.alt = title;
+          dlBtn.href = src;
+          var match = /\.([a-z0-9]+)(?:[?#].*)?$/i.exec(src || "");
+          var ext = match ? match[1].toLowerCase() : "jpg";
+          dlBtn.download = title + "." + ext;
+          modal.classList.add("open");
+          document.body.style.overflow = "hidden";
+          closeBtn.focus();
+        }
+        function closeModal() {
+          modal.classList.remove("open");
+          document.body.style.overflow = "";
+          setTimeout(function () {
+            imgEl.src = "";
+          }, 300);
+          if (lastFocus && lastFocus.focus) lastFocus.focus();
+        }
+        function activateCard(card) {
+          openModal(
+            card.dataset.img,
+            card.dataset.title || "Certificate",
+            card.dataset.issuer || "",
+          );
+        }
+
+        var certTrack = document.getElementById("certTrack");
+        if (certTrack) {
+          certTrack.addEventListener("click", function (e) {
+            var card = e.target.closest(".cert-card[data-img]");
+            if (card && card.getAttribute("aria-hidden") !== "true")
+              activateCard(card);
+          });
+          certTrack.addEventListener("keydown", function (e) {
+            if (e.key !== "Enter" && e.key !== " ") return;
+            var card = e.target.closest(".cert-card[data-img]");
+            if (card && card.getAttribute("aria-hidden") !== "true") {
+              e.preventDefault();
+              activateCard(card);
             }
           });
-        }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
-        revealEls.forEach(function (el) { ro.observe(el); });
-      } else {
-        revealEls.forEach(function (el) { el.classList.add('is-visible'); });
-      }
+        }
 
-      /* ── HERO POINTER PARALLAX ── */
-      var scene = document.getElementById('heroScene');
-      if (scene) {
-        var target = { x: 0, y: 0 };
-        var current = { x: 0, y: 0 };
-        var raf = null;
-        var enabled = false;
+        /* Pause the marquee while off-screen */
+        var trackWrap = document.querySelector(".cert-track-wrap");
+        if (trackWrap && "IntersectionObserver" in window) {
+          var wrapIO = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                trackWrap.classList.toggle(
+                  "is-offscreen",
+                  !entry.isIntersecting,
+                );
+              });
+            },
+            { threshold: 0 },
+          );
+          wrapIO.observe(trackWrap);
+        }
 
-        function render() {
-          current.x += (target.x - current.x) * 0.12;
-          current.y += (target.y - current.y) * 0.12;
-          scene.style.setProperty('--mx', current.x.toFixed(3));
-          scene.style.setProperty('--my', current.y.toFixed(3));
-          if (Math.abs(target.x - current.x) > 0.001 || Math.abs(target.y - current.y) > 0.001) {
-            raf = requestAnimationFrame(render);
-          } else {
-            raf = null;
+        closeBtn.addEventListener("click", closeModal);
+        backdrop.addEventListener("click", closeModal);
+
+        document.addEventListener("keydown", function (e) {
+          if (!modal.classList.contains("open")) return;
+          if (e.key === "Escape") {
+            closeModal();
+            return;
           }
-        }
-        function kick() { if (raf === null) raf = requestAnimationFrame(render); }
-
-        var bounds = null;
-        function measure() { bounds = scene.getBoundingClientRect(); }
-
-        function onPointerMove(e) {
-          if (!bounds) measure();
-          var nx = (e.clientX - bounds.left) / bounds.width * 2 - 1;
-          var ny = (e.clientY - bounds.top) / bounds.height * 2 - 1;
-          target.x = Math.max(-1, Math.min(1, nx));
-          target.y = Math.max(-1, Math.min(1, ny));
-          kick();
-        }
-        function onPointerLeave() {
-          target.x = 0; target.y = 0; kick();
-        }
-        function enable() {
-          if (enabled) return;
-          enabled = true;
-          measure();
-          scene.addEventListener('pointermove', onPointerMove, { passive: true });
-          scene.addEventListener('pointerleave', onPointerLeave, { passive: true });
-          scene.addEventListener('pointerenter', measure, { passive: true });
-          window.addEventListener('resize', measure, { passive: true });
-        }
-        function disable() {
-          if (!enabled) return;
-          enabled = false;
-          scene.removeEventListener('pointermove', onPointerMove);
-          scene.removeEventListener('pointerleave', onPointerLeave);
-          scene.removeEventListener('pointerenter', measure);
-          window.removeEventListener('resize', measure);
-          target.x = target.y = current.x = current.y = 0;
-          scene.style.setProperty('--mx', '0');
-          scene.style.setProperty('--my', '0');
-        }
-        function sync() {
-          if (finePointer.matches && !prefersReduced.matches) enable();
-          else disable();
-        }
-        sync();
-        if (prefersReduced.addEventListener) {
-          prefersReduced.addEventListener('change', sync);
-          finePointer.addEventListener('change', sync);
-        } else if (prefersReduced.addListener) {
-          prefersReduced.addListener(sync);
-          finePointer.addListener(sync);
-        }
-      }
-
-      /* ── CERT CARDS : keyboard support + modal ── */
-      var modal    = document.getElementById('certModal');
-      var backdrop = document.getElementById('certModalBackdrop');
-      var imgEl    = document.getElementById('certModalImg');
-      var closeBtn = document.getElementById('certModalClose');
-      var dlBtn    = document.getElementById('certModalDownload');
-      var titleEl  = document.getElementById('certModalTitle');
-      var issuerEl = document.getElementById('certModalIssuer');
-      var lastFocus = null;
-
-      document.querySelectorAll('.cert-card[data-img]').forEach(function (card) {
-        if (card.getAttribute('aria-hidden') === 'true') return;
-        card.tabIndex = 0;
-        card.setAttribute('role', 'button');
-        card.setAttribute('aria-label', 'View certificate: ' + (card.dataset.title || 'Certificate'));
-      });
-
-      function openModal(src, title, issuer) {
-        lastFocus = document.activeElement;
-        titleEl.textContent  = title;
-        issuerEl.textContent = issuer;
-        imgEl.src = src; imgEl.alt = title;
-        dlBtn.href = src; dlBtn.download = title + '.jpg';
-        modal.classList.add('open');
-        document.body.style.overflow = 'hidden';
-        closeBtn.focus();
-      }
-      function closeModal() {
-        modal.classList.remove('open');
-        document.body.style.overflow = '';
-        setTimeout(function () { imgEl.src = ''; }, 300);
-        if (lastFocus && lastFocus.focus) lastFocus.focus();
-      }
-      function activateCard(card) {
-        openModal(card.dataset.img, card.dataset.title || 'Certificate', card.dataset.issuer || '');
-      }
-
-      var certTrack = document.getElementById('certTrack');
-      if (certTrack) {
-        certTrack.addEventListener('click', function (e) {          var card = e.target.closest('.cert-card[data-img]');
-          if (card && card.getAttribute('aria-hidden') !== 'true') activateCard(card);
-        });
-        certTrack.addEventListener('keydown', function (e) {
-          if (e.key !== 'Enter' && e.key !== ' ') return;
-          var card = e.target.closest('.cert-card[data-img]');
-          if (card && card.getAttribute('aria-hidden') !== 'true') {
-            e.preventDefault();
-            activateCard(card);
+          if (e.key === "Tab") {
+            var focusables = modal.querySelectorAll(
+              "a[href], button:not([disabled])",
+            );
+            if (!focusables.length) return;
+            var first = focusables[0];
+            var last = focusables[focusables.length - 1];
+            if (e.shiftKey && document.activeElement === first) {
+              e.preventDefault();
+              last.focus();
+            } else if (!e.shiftKey && document.activeElement === last) {
+              e.preventDefault();
+              first.focus();
+            }
           }
         });
-      }
 
-      /* Pause the marquee while off-screen */
-      var trackWrap = document.querySelector('.cert-track-wrap');
-      if (trackWrap && 'IntersectionObserver' in window) {
-        var wrapIO = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            trackWrap.classList.toggle('is-offscreen', !entry.isIntersecting);
-          });
-        }, { threshold: 0 });
-        wrapIO.observe(trackWrap);
-      }
-
-      closeBtn.addEventListener('click', closeModal);
-      backdrop.addEventListener('click', closeModal);
-
-      document.addEventListener('keydown', function (e) {
-        if (!modal.classList.contains('open')) return;
-        if (e.key === 'Escape') { closeModal(); return; }
-        if (e.key === 'Tab') {
-          var focusables = modal.querySelectorAll('a[href], button:not([disabled])');
-          if (!focusables.length) return;
-          var first = focusables[0];
-          var last  = focusables[focusables.length - 1];
-          if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
-          else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
-        }
-      });
-
-      /* ── Cleanup on unload ── */
-      window.addEventListener('pagehide', function () {
-        window.removeEventListener('scroll', onScroll);
-      });
-    })();
-  </script>
-
-</body>
+        /* ── Cleanup on unload ── */
+        window.addEventListener("pagehide", function () {
+          window.removeEventListener("scroll", onScroll);
+        });
+      })();
+    </script>
+  </body>
 </html>
